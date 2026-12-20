@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:161b22,100:21262d&height=145&section=header&text=Randi&fontSize=44&fontColor=e6edf3&fontAlignY=40&desc=@RforRan%20%E2%80%A2%20Laravel%20%E2%80%A2%20Docker%20%E2%80%A2%20Rust%20Learner&descAlignY=63&descSize=15&descColor=8b949e&animation=fadeIn" width="100%" alt="Randi header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0d1117&height=165&section=header&text=Randi&fontSize=44&fontColor=e6edf3&fontAlignY=38&desc=@RforRan%20%E2%80%A2%20Laravel%20%E2%80%A2%20Docker%20%E2%80%A2%20Rust%20Learner&descAlignY=62&descSize=15&descColor=8b949e&animation=fadeIn" width="100%" alt="Randi header" />
 </div>
 
 <p align="center">
@@ -48,9 +48,9 @@ fn main() {
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[A-Reminder](https://github.com/RforRan/A-Reminder)** | Asisten pengingat tugas dan jadwal presensi SPADA FTI UPGRIS yang berjalan ringan di Docker | `Rust` `Docker` |
-| **[PortLink](https://github.com/RforRan/PortLink)** | Aplikasi shortlink dan bio link internal PDAM untuk mengelola tautan terpusat | `Laravel` `Blade` |
-| **[e-commerce](https://github.com/RforRan/e-commerce)** | Aplikasi projek toko baju branded dengan katalog produk berbasis web | `HTML` `Web` |
+| **[A&#8209;Reminder](https://github.com/RforRan/A-Reminder)** | Pengingat tugas & jadwal presensi SPADA FTI UPGRIS berbasis Rust di Docker | `Rust`&nbsp;`Docker` |
+| **[PortLink](https://github.com/RforRan/PortLink)** | Aplikasi shortlink dan bio link internal PDAM untuk mengelola tautan terpusat | `Laravel`&nbsp;`Blade` |
+| **[e&#8209;commerce](https://github.com/RforRan/e-commerce)** | Aplikasi proyek toko baju branded dengan katalog produk berbasis web | `HTML`&nbsp;`Web` |
 
 ### Activity
 
